@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Simple Socket.io Chat</title>
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <main class="chat">
+      <section class="chat__container">
+        <h1 class="chat__title">Simple Socket.io Chat</h1>
+
+        <p class="chat__description">
+          Type a message and send it to the Express + Socket.io server.
+        </p>
+
+        <form class="chat__form" id="messageForm">
+          <input
+            class="chat__input"
+            id="messageInput"
+            type="text"
+            placeholder="Enter your message..."
+            autocomplete="off"
+          />
+
+          <button class="chat__button" type="submit">Send Message</button>
+        </form>
+
+        <section class="chat__messages">
+          <h2 class="chat__subtitle">Server responses:</h2>
+
+          <ul class="chat__list" id="messagesList"></ul>
+        </section>
+      </section>
+    </main>
+
+    <!-- Socket.io client library from the server -->
+    <script src="/socket.io/socket.io.js"></script>
+
+    <!-- Our client-side JavaScript -->
+    <script src="./client.js"></script>
+  </body>
+</html>
